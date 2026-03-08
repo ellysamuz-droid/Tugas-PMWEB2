@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Remind Imunisasi</title>
+
+    <link rel="stylesheet" href="RemindImun.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h1 class="logo-text">SISTEM REMINDER IMUNISASI</h1>
+        </header> 
+
+        <img src="Remind Imunisasi.jpg" alt="banner">
+
+        <div class="form-registrasi">
+
+                <h2>Silahkan Registrasi</h2>
+
+                <div id="section" class="form-section">
+                    <form name="myForm">
+                        <label for="nama_input" style="display: block; margin-bottom: 10px;">Masukkan Nama Anda:</label>
+                        <input type="text" name="nama" placeholder="cnth: Salsa Azzahra">
+                        <button type="button" onclick="lanjutkan(event)">Lanjut</button>
+                    </form>
+                </div>
+
+                <div id="section2" class="form-section2" style="display: none;">
+                    <form name="myForm2" >
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email">
+
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Min.8 karakter">
+
+                        <button type="button" onclick="kirimData()">Daftar</button>
+                    </form>
+                </div>
+                
+                <script src="RemindImun.js"></script>
+        </div>
+
+        <h2>Daftar Imunisasi 0-12 Bulan</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Usia</th>
+                    <th>Jenis Imunisasi</th>
+                </tr>
+            </thead> 
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>0-24 jam</td>
+                    <td>Hepatitis B (HB-0), Polio 0</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>0-1 Bulan</td>
+                    <td>BCG</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>2 Bulan</td>
+                    <td>DPT-HB-Hib 1, Polio 1(tetes), PCV 1, Rotavirus 1</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>3 Bulan</td>
+                    <td>DPT-HB-Hib 2, Polio 2(tetes), PCV 2, Rotavirus 2</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>4 Bulan</td>
+                    <td>DPT-HB-Hib 3, Polio 3(tetes), Polio Suntik (IPV), PCV 3, Rotavirus 3</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>6 Bulan</td>
+                    <td>Influenza (dosis 1), PCV 3 (opsional), Rotavirus 3</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>9 Bulan</td>
+                    <td>MR/Campak 1, Japanese Encephalitis (JE-Daerah endemis)</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>12-15 Bulan</td>
+                    <td>Booster PCV, MR/Campak 2, Hepatitis A, Varicella (cacar air)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Tips Menjaga Kesehatan Bayi</h2>
+        <div class="tips">
+            <h5>Bagi Ibu Cermat, menjaga kesehatan bayi pasti prioritas. Berikut tips dan penjelasannya</h5>
+            <ul>
+                <li><a href="https://www.jurnal.fkunisa.ac.id/index.php/MA/article/view/84/79">Memberikan ASI Eksklusif 0-12Bulan</a></li>
+                <li><a href="https://drive.google.com/file/d/1tXs2TAJcYd8vHf69kqLbskXCOWrIHhCv/view?usp=sharing">Melakukan Imunisasi Dasar Lengkap</a></li>
+                <li><a href="https://teewanjournal.com/index.php/jikkn/article/view/1445/735">Meningkatkan Pengetahuan Orang Tua Mengenai Imunisasi</a></li>
+                <li><a href="https://jurnal.unar.ac.id/index.php/jamunar/article/view/465/352">Mengikuti Program Imunisasi dan Pemeriksaan Kesehatan Secara Rutin</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
